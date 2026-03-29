@@ -2,6 +2,10 @@
 
 An implementation of Claude Code capabilities using the Model Context Protocol (MCP).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/sdglbl-mcp-claude-code).
+
 ## Overview
 
 This project provides an MCP server that implements Claude Code-like functionality, allowing Claude to directly execute instructions for modifying and improving project files. By leveraging the Model Context Protocol, this implementation enables seamless integration with various MCP clients including Claude Desktop.
